@@ -1,0 +1,13 @@
+{
+  "name": "etf-backtest-lab",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "bash scripts/dev.sh",
+    "start:dev": "bash scripts/dev.sh",
+    "strt:dev": "bash scripts/dev.sh",
+    "stop:dev": "bash scripts/stop_dev.sh",
+    "import:yfinance": "cd backend && python3 scripts/import_yfinance.py",
+    "build": "npm --prefix frontend run build"
+  }
+}

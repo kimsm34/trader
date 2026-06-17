@@ -1,0 +1,30 @@
+{
+  "initial_capital": 10000,
+  "start_date": "1999-01-01",
+  "end_date": null,
+  "rebalance": "M",
+  "strategies": [
+    {
+      "name": "A1_SPY_100",
+      "description": "S&P500 benchmark",
+      "weights": {
+        "SPY": 1.0
+      }
+    },
+    {
+      "name": "A2_QQQ_100",
+      "description": "Nasdaq-100 benchmark",
+      "weights": {
+        "QQQ": 1.0
+      }
+    },
+    {
+      "name": "B1_QQQ_60_SMH_40",
+      "description": "Nasdaq-100 plus semiconductor core",
+      "weights": {
+        "QQQ": 0.6,
+        "SMH": 0.4
+      }
+    }
+  ]
+}

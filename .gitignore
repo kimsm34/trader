@@ -1,0 +1,24 @@
+.DS_Store
+
+# Local secrets and runtime state
+.env
+*.env
+backend/.env
+.logs/
+.mysql/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local editor state
+.idea/
+.vscode/
+
